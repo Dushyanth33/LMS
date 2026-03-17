@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>LearnHub - Master New Skills</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="lh-header">
+        <div class="lh-container lh-header-inner">
+          <div class="lh-logo">LearnHub</div>
+          <nav class="lh-nav">
+            <button data-route="home" class="lh-nav-link is-active">Home</button>
+            <button data-route="courses" class="lh-nav-link">Courses</button>
+            <button data-route="dashboard" class="lh-nav-link">Dashboard</button>
+          </nav>
+          <div class="lh-header-actions">
+            <button data-route="login" class="lh-btn lh-btn-ghost">Log in</button>
+            <button data-route="register" class="lh-btn lh-btn-primary">Sign up</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="lh-main">
+        <section id="view-root" class="lh-container"></section>
+      </main>
+
+      <footer class="lh-footer">
+        <div class="lh-container lh-footer-inner">
+          <span>© <span id="year"></span> LearnHub. All rights reserved.</span>
+          <div class="lh-footer-links">
+            <a href="#" aria-label="Terms">Terms</a>
+            <a href="#" aria-label="Privacy">Privacy</a>
+            <a href="#" aria-label="Support">Support</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="app.js" type="module"></script>
+  </body>
+  </html>
+
